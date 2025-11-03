@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sentiment Detector</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Load TensorFlow.js and a simple toxicity model -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.7.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/toxicity"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Sentiment Detector (Toxicity Demo)</h1>
+    <textarea id="inputText" placeholder="Type a sentence..."></textarea>
+    <button onclick="analyze()">Analyze</button>
+    <div id="result"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
